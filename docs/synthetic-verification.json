@@ -1,0 +1,13 @@
+{
+  "mode": "DEMO_SYNTHETIC",
+  "description": "4s at -50dBm; 30s alternating -66/-64dBm at 0.1s intervals; default Config",
+  "boundary_transitions": {
+    "baseline": 300,
+    "improved": 0
+  },
+  "boundary_final_state": "NEAR",
+  "after_timeout": {
+    "baseline": "LOST",
+    "improved": "LOST"
+  }
+}
